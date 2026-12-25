@@ -1,0 +1,1 @@
+{"dependencies":{"cors":"^2.8.5","express":"^4.19.2","socket.io":"^4.7.5"},"description":"Express + Socket.io server for the Real-time Chat App","main":"index.js","name":"realtime-chat-server","scripts":{"dev":"node --watch index.js","start":"node index.js"},"type":"module","version":"1.0.0"}
